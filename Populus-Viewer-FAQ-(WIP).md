@@ -1,5 +1,7 @@
 ## Getting Started
 
+### How can I create an account?
+
 ### How do I sign in and out of Populus?
 
 To sign in, enter your username, password and homeserver on the initial landing page. To log out, navigated to your profile (in the upper right of the resource listing), and click "logout"
