@@ -1,74 +1,38 @@
 ## Getting Started
 
-<details>
-<summary><h3>How do I sign in to Populus?</h3></summary>
-</details>
+### How do I sign in and out of Populus?
 
-<details>
-<summary><h3>How can I integrate Populus with a university login system?</h3></summary>
+To sign in, enter your username, password and homeserver on the initial landing page. To log out, navigated to your profile (in the upper right of the resource listing), and click "logout"
 
-</details>
+![login video](https://user-images.githubusercontent.com/6383381/179044750-edb0d8c3-b040-43a2-b3d9-38fd5c033ff4.mp4)
+
+### How can I integrate Populus with a university login system?
 
 ## Viewing Resources
 
-<details>
-<summary><h3>How do I navigate a resource?</h3></summary>
+### How do I navigate a resource?
 
-</details>
+### How do I create an annotation?
 
-<details>
-<summary><h3>How do I create an annotation?</h3></summary>
+### How do I delete an annotation?
 
-</details>
+### How do I view and reply to an existing annotation?
 
-<details>
-<summary><h3>How do I delete an annotation?</h3></summary>
+### How can I view a list of annotations?
 
-</details>
+### How can I control who is allowed to comment on an annotation?
 
-<details>
-<summary><h3>How do I view and reply to an existing annotation?</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>How can I view a list of annotations?</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>How can I control who is allowed to comment on an annotation?</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>How can I control who has access to a resource?</h3></summary>
-
-</details>
+### How can I control who has access to a resource?
 
 ## Managing Resources
 
-<details>
-<summary><h3>How do I upload a PDF or other annotatable resource?</h3></summary>
 
-</details>
+### How do I upload a PDF or other annotatable resource?
 
-<details>
-<summary><h3>How do I edit the details of a file?</h3></summary>
+### How do I edit the details of a file?
 
-</details>
+### How do I add a file to a collection?
 
-<details>
-<summary><h3>How do I add a file to a collection?</h3></summary>
+### How do I control who has access to a collection?
 
-</details>
-
-<details>
-<summary><h3>How do I control who has access to a collection?</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>How do I open a resource in a collection?</h3></summary>
-
-</details>
+### How do I open a resource in a collection?
