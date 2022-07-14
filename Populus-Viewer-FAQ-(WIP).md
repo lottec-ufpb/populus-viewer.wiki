@@ -4,8 +4,6 @@
 
 To sign in, enter your username, password and homeserver on the initial landing page. To log out, navigated to your profile (in the upper right of the resource listing), and click "logout"
 
-https://user-images.githubusercontent.com/6383381/179044750-edb0d8c3-b040-43a2-b3d9-38fd5c033ff4.mp4
-
 ### How can I integrate Populus with a university login system?
 
 ## Viewing Resources
