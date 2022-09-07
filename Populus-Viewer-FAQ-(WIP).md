@@ -22,6 +22,18 @@ If you then enter the address for your matrix server when logging in to Populus,
 
 General information on configuring OpenId Connect Providers can be found [here](https://matrix-org.github.io/synapse/latest/openid.html). A helpful blog post about configuring Synapse for authentication via SAML can be found [here](https://nickx.hu/posts/2020-07-13-matrix-synapse-shibboleth-saml.html).
 
+## Managing Resources
+
+### How do I upload a PDF or other annotatable resource?
+
+### How do I edit the details of a file?
+
+### How do I add a file to a collection?
+
+### How do I control who has access to a collection?
+
+### How do I open a resource in a collection?
+
 ## Viewing Resources
 
 ### How do I navigate a resource?
@@ -38,15 +50,3 @@ General information on configuring OpenId Connect Providers can be found [here](
 
 ### How can I control who has access to a resource?
 
-## Managing Resources
-
-
-### How do I upload a PDF or other annotatable resource?
-
-### How do I edit the details of a file?
-
-### How do I add a file to a collection?
-
-### How do I control who has access to a collection?
-
-### How do I open a resource in a collection?
