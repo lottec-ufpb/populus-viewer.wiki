@@ -10,6 +10,18 @@ To sign in, enter your username, password and homeserver on the initial landing 
 
 ### How can I integrate Populus with a university login system?
 
+To do this, you'll need to 
+
+1. Run your own matrix server (probably a [Synapse](https://matrix-org.github.io/synapse/latest/setup/installation.html) instance), 
+
+2. figure out if your university login supports SAML or OpenId Connect. 
+
+3. Get your university's IT department to help you configure your Synapse server to authenticate with your university using those services.
+
+If you then enter the address for your matrix server when logging in to Populus, you should be able to select from these options for 
+
+General information on configuring OpenId Connect Providers can be found [here](https://matrix-org.github.io/synapse/latest/openid.html). A helpful blog post about configuring Synapse for authentication via SAML can be found [here](https://nickx.hu/posts/2020-07-13-matrix-synapse-shibboleth-saml.html).
+
 ## Viewing Resources
 
 ### How do I navigate a resource?
