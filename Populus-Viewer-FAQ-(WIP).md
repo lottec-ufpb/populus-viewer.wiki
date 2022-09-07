@@ -26,6 +26,12 @@ General information on configuring OpenId Connect Providers can be found [here](
 
 ### How do I upload a PDF or other annotatable resource?
 
+First, click the file upload icon
+
+![20220907_13h59m18s_grim](https://user-images.githubusercontent.com/6383381/188958683-93520ed0-6737-4e59-8691-e1101f5ed08c.png)
+
+Then select a file to discuss, a name for the discussion, and optionally create a short description. If the name you'd like to use isn't available, you can create an "alias" for your discussion under "advanced settings". The alias will distinguish your discussion from other discussions with the same displayed name.
+
 ### How do I edit the details of a file?
 
 ### How do I add a file to a collection?
