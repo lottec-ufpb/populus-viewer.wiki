@@ -42,7 +42,9 @@ Then click the "gear" icon from the options that appear. This will open the sett
 
 ### How do I add a file to a collection?
 
-Hover your cursor over the collection name. A "show more" three dots icon will become visible. If you're allowed to manage the discussion, clicking the three dots will reveal icons for all of the actions you're allowed to perform on the collection. The square box icon means "add a new discussion to this collection".
+Hover your cursor over the collection name. A "show more" three dots icon will become visible. If you're allowed to manage the discussion, clicking the three dots will reveal icons for all of the actions you're allowed to perform on the collection. The square box icon with a plus means "add a new discussion to this collection".
+
+![add-discussion](https://user-images.githubusercontent.com/6383381/189551282-56ffd3f2-7373-448f-a5b1-743038007c0a.png)
 
 ### How do I control who has access to a collection?
 
