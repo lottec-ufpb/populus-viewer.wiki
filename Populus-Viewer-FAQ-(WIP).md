@@ -48,6 +48,14 @@ Hover your cursor over the collection name. A "show more" three dots icon will b
 
 ### How do I control who has access to a collection?
 
+You can manage membership for a collection by clicking the icon with an image of a person and a plus sign:
+
+![populus-spaces-controls](https://user-images.githubusercontent.com/6383381/191106052-d056d606-4eae-48c2-86e2-a23e34ecc42a.png)
+
+This will open a menu that lets you invite, remove, and ban people from your collection.
+
+More fine-grained access control settings can be accessed by clicking the "gear" icon that's to the right of the person-plus icon, and adjusting the settings for the collection.
+
 ### How do I open a resource in a collection?
 
 ## Viewing Resources
