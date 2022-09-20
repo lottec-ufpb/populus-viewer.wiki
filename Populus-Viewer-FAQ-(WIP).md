@@ -38,7 +38,7 @@ First, click on the "show more" three dots on the card associated with the discu
 
 ![populus-ui](https://user-images.githubusercontent.com/6383381/189550939-04274446-52f9-4be9-9047-01941afec3e7.png)
 
-Then click the "gear" icon from the options that appear. This will open the settings for the room, where you can edit the file details and more generally manage the discussion.
+Then click the "gear" icon from the options that appear. This will open the settings for the room, where you can edit the file details and more generally manage the discussion. This is also where you can set an "avatar" image for the resource that will determine what the resource looks like in listings.
 
 ### How do I add a file to a collection?
 
@@ -58,9 +58,16 @@ More fine-grained access control settings can be accessed by clicking the "gear"
 
 ### How do I open a resource in a collection?
 
+If you click on the icon for the resource, a filter will be applied to your list of resources to pull that one resource into view. You can then view it as usual using the instructions under **Viewing Resources**, below.
+
 ## Viewing Resources
 
-### How do I navigate a resource?
+### How do I view a resource?
+
+Click on either the resource title or the resource's image to navigate to the resource.
+
+![populus-ui](https://user-images.githubusercontent.com/6383381/191336958-ffed0c73-a34e-43f3-b6b1-13ff9d4af44f.png)
+
 
 ### How do I create an annotation?
 
@@ -73,4 +80,3 @@ More fine-grained access control settings can be accessed by clicking the "gear"
 ### How can I control who is allowed to comment on an annotation?
 
 ### How can I control who has access to a resource?
-
