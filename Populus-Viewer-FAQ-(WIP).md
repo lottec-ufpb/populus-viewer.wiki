@@ -68,8 +68,23 @@ Click on either the resource title or the resource's image to navigate to the re
 
 ![populus-ui](https://user-images.githubusercontent.com/6383381/191336958-ffed0c73-a34e-43f3-b6b1-13ff9d4af44f.png)
 
-
 ### How do I create an annotation?
+
+To create an annotation you need to 1. highlight what you want to annotate and 2. press the annotation button.
+
+The annotation button looks like this:
+
+![populus-bar](https://user-images.githubusercontent.com/6383381/191825755-5df71d1c-5aea-4933-80d9-066a46489933.png)
+
+To create a selection:
+
+1. For text: just highlight the text in the usual way
+
+2. For audio: *long press* in the timeline around where you want to annotate. Resize by dragging the ends of the higlighted region
+
+3. For video: Just like with audio, but if you select a portion of timeline and then click or tap the video itself, a selection rectangle will occur that you can use to annotate just a specific region of the video during that portion of the timeline.
+
+4. For images: *long press* to create a selection rectangle, the resize or move the rectangle to indicate the region you want to annotate.
 
 ### How do I delete an annotation?
 
