@@ -86,9 +86,19 @@ To create a selection:
 
 4. For images: *long press* to create a selection rectangle, the resize or move the rectangle to indicate the region you want to annotate.
 
+### How do I view and reply to an existing annotation?
+
+Click on the annotation. The annotation and associated discussion will appear in a sidebar on the right side of your screen (or over the whole screen on a smaller mobile device). While viewing an annotation, you can toggle the visibility of the associated discussion by clicking the "discussion" icon in the vertical bar on the right hand side of the screen:
+
+![populus-sidebar](https://user-images.githubusercontent.com/6383381/191828013-a2080445-514f-4045-9c1e-3ff8b55a489d.png)
+
 ### How do I delete an annotation?
 
-### How do I view and reply to an existing annotation?
+While viewing the annotation, press the "delete" button from the document controls at the bottom of the screen, and confirm that you want to delete the annotation.
+
+![populus-bar](https://user-images.githubusercontent.com/6383381/191828882-adf9e541-8552-4257-ab8f-9e3db144e9d8.png)
+
+Populus will generally not allow you to delete other people's annotations, unless you're the owner of the resource being annotated.
 
 ### How can I view a list of annotations?
 
