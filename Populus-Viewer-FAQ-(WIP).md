@@ -102,6 +102,25 @@ Populus will generally not allow you to delete other people's annotations, unles
 
 ### How can I view a list of annotations?
 
+To view a list of annotations, click the annotation listing toggle icon while viewing a resource:
+
+![20220926_14h12m58s_grim](https://user-images.githubusercontent.com/6383381/192361361-4266d2d8-e423-46df-8966-b0856fb9aba3.png)
+
+You can filter the listing using the search bar at the bottom. Pro tip: type "@" to filter by annotation creator, and type "~" to use a special filter like "unread" or "questions"
+
 ### How can I control who is allowed to comment on an annotation?
 
-### How can I control who has access to a resource?
+To control access to a particular annotation, first access the settings for that annotation, by clicking the "more options" dots while viewing the annotation:
+
+![20220926_14h21m23s_grim](https://user-images.githubusercontent.com/6383381/192362940-8b88589f-c838-42fe-ab7a-548901e19b27.png)
+![20220926_14h21m08s_grim](https://user-images.githubusercontent.com/6383381/192362938-38dee4e4-88c3-4f01-aef0-ffdb7065a48a.png)
+
+You can then use the settings modal to control who is allowed to do what in the annotation. In particular, to make the annotation "read only", change the settings so that not everybody is allowed to send messages in the annotation:
+
+![20220926_14h28m15s_grim](https://user-images.githubusercontent.com/6383381/192363540-67bbedc7-2b9e-4597-b135-3b8b233708fc.png)
+
+### How can I control who has access to an annotation?
+
+Access the settings for the annotation, as above, and then click access to configure who has access. In particular, setting "join rule" to "invite only" will prevent others from joining by clicking the anotation, and setting "visibility" to "hidden" will prevent non-members from seeing the annotation. 
+
+![20220926_14h31m28s_grim](https://user-images.githubusercontent.com/6383381/192364327-c3b9cf43-808f-49e3-922c-b8d0155c9863.png)
