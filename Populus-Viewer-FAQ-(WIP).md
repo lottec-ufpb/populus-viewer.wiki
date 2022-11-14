@@ -2,6 +2,12 @@
 
 ### How can I create an account?
 
+You can either sign in with an existing matrix account, or create a new account. 
+
+To create a new account on the publicly available populus server, got to [the login page](https://opentower.github.io/populus-viewer/), click "register", and then enter your name and a password. You'll be prompted to complete a capcha, and then logged in to populus.
+
+To create an account using an SSO provider (like Google, facebook, github, or 0Auth), first find a server that supports that SSO provider (matrix.org is a good choice), and then enter that server's name on the [login page](https://opentower.github.io/populus-viewer/). A list of SSO provider options should appear, and you can click the one that you want to use. 
+
 ### How do I sign in and out of Populus?
 
 To sign in, enter your username, password and homeserver on the initial landing page. To log out, navigated to your profile (in the upper right of the resource listing), and click "logout"
